@@ -1,0 +1,13 @@
+{
+  "name": "spaceship-game",
+  "version": "1.0.0",
+  "author": "Your Name",
+  "editor": "creator",
+  "version_editor": "3.8.8",
+  "packages": [],
+  "id": "com.example.spaceshipgame",
+  "creator": {
+    "version": "3.8.8"
+  },
+  "uuid": "ff7ea178-a30d-4310-b81c-661342ac2308"
+}

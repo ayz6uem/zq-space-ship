@@ -1,0 +1,24 @@
+{
+  "ver": "1.1.50",
+  "importer": "scene",
+  "imported": true,
+  "uuid": "4a4ff202-55c4-4baf-aa0f-6c2082a9bbce",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {
+    ".json": {
+      "importer": "scene",
+      "uuid": "d54f8230-8472-48af-a6e2-68bc98ce042d",
+      "displayName": "MainScene",
+      "ver": "0.0.0",
+      "imported": false,
+      "files": [],
+      "subMetas": {},
+      "userData": {},
+      "id": "",
+      "name": ""
+    }
+  },
+  "userData": {}
+}

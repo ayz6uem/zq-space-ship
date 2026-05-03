@@ -1,0 +1,26 @@
+{
+  "ver": "1.1.50",
+  "importer": "prefab",
+  "imported": true,
+  "uuid": "4c983ef6-775f-47f4-b01c-765453d7ee8a",
+  "files": [
+    ".json"
+  ],
+  "subMetas": {
+    ".json": {
+      "importer": "prefab",
+      "uuid": "88dbacbf-b8f8-403d-b76b-e67805d165b2",
+      "displayName": "Meteor",
+      "ver": "0.0.0",
+      "imported": false,
+      "files": [],
+      "subMetas": {},
+      "userData": {},
+      "id": "",
+      "name": ""
+    }
+  },
+  "userData": {
+    "syncNodeName": "Meteor"
+  }
+}

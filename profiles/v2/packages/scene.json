@@ -1,0 +1,253 @@
+{
+  "__version__": "1.0.3",
+  "builder": {},
+  "gizmos-infos": {
+    "is2D": false,
+    "is3DIcon": false,
+    "iconSize": 2,
+    "gridVisible": true,
+    "originAxis2D": {
+      "x_visible": true,
+      "y_visible": true,
+      "z_visible": false
+    },
+    "originAxis3D": {
+      "x_visible": true,
+      "y_visible": false,
+      "z_visible": true
+    },
+    "gridColor": [
+      166,
+      166,
+      166,
+      255
+    ],
+    "transformToolName": "position",
+    "pivot": "pivot",
+    "coordinate": "local",
+    "toolsVisibility3d": true
+  },
+  "snap-configs": {
+    "position": {
+      "x": 1,
+      "y": 1,
+      "z": 1
+    },
+    "rotation": 1,
+    "scale": 1,
+    "isPositionSnapEnabled": false,
+    "isRotationSnapEnabled": false,
+    "isScaleSnapEnabled": false
+  },
+  "rect-snap-configs": {
+    "enableSnapping": true,
+    "snapThreshold": 4
+  },
+  "camera-infos": {
+    "f43b2df4-1eff-4d0f-adc1-4d33963cc2e0": {
+      "position": {
+        "x": 15.907736923319867,
+        "y": 15.907736923319867,
+        "z": 15.90773692331986
+      },
+      "rotation": {
+        "x": -0.27984814233312133,
+        "y": 0.3647051996310009,
+        "z": 0.11591689595929512,
+        "w": 0.8804762392171493
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": 0,
+        "y": 0,
+        "width": 1268,
+        "height": 902
+      },
+      "scale": 1
+    },
+    "6461f687-af22-49d6-9f79-b401f313e3e4": {
+      "position": {
+        "x": 15.907736922180291,
+        "y": 15.907736922180288,
+        "z": 15.907736922180284
+      },
+      "rotation": {
+        "x": -0.27984814233312133,
+        "y": 0.3647051996310009,
+        "z": 0.11591689595929512,
+        "w": 0.8804762392171493
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": 0,
+        "y": 0,
+        "width": 1268,
+        "height": 902
+      },
+      "scale": 1
+    },
+    "410fb52a-1c7b-47b1-acde-a94377ce0882": {
+      "position": {
+        "x": 15.907736922189555,
+        "y": 15.907736922189553,
+        "z": 15.90773692218955
+      },
+      "rotation": {
+        "x": -0.27984814233312133,
+        "y": 0.3647051996310009,
+        "z": 0.11591689595929512,
+        "w": 0.8804762392171493
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": 0,
+        "y": 0,
+        "width": 1268,
+        "height": 902
+      },
+      "scale": 1
+    },
+    "51974a26-1c54-4d57-bc46-3298ca53460d": {
+      "position": {
+        "x": 15.907736923319867,
+        "y": 15.907736923319867,
+        "z": 15.90773692331986
+      },
+      "rotation": {
+        "x": -0.27984814233312133,
+        "y": 0.3647051996310009,
+        "z": 0.11591689595929512,
+        "w": 0.8804762392171493
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": 0,
+        "y": 0,
+        "width": 1268,
+        "height": 902
+      },
+      "scale": 1
+    },
+    "4c983ef6-775f-47f4-b01c-765453d7ee8a": {
+      "position": {
+        "x": 586.051579486741,
+        "y": 426.05157948674105,
+        "z": 106.05157948674105
+      },
+      "rotation": {
+        "x": -0.27984814233312133,
+        "y": 0.3647051996310009,
+        "z": 0.11591689595929512,
+        "w": 0.8804762392171493
+      },
+      "viewCenter": {
+        "x": 480,
+        "y": 320,
+        "z": 0
+      },
+      "contentRect": {
+        "x": 0,
+        "y": 0,
+        "width": 1268,
+        "height": 902
+      },
+      "scale": 1
+    },
+    "d8968a2c-f82b-4329-a1df-5df4f70d4eaf": {
+      "position": {
+        "x": 15.907736923319867,
+        "y": 15.907736923319867,
+        "z": 15.90773692331986
+      },
+      "rotation": {
+        "x": -0.27984814233312133,
+        "y": 0.3647051996310009,
+        "z": 0.11591689595929512,
+        "w": 0.8804762392171493
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": 0,
+        "y": 0,
+        "width": 1268,
+        "height": 902
+      },
+      "scale": 1
+    },
+    "4a4ff202-55c4-4baf-aa0f-6c2082a9bbce": {
+      "position": {
+        "x": 2476.743263248882,
+        "y": 2476.7432632488812,
+        "z": 2476.743263248881
+      },
+      "rotation": {
+        "x": -0.27984814233312133,
+        "y": 0.3647051996310009,
+        "z": 0.11591689595929512,
+        "w": 0.8804762392171493
+      },
+      "viewCenter": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "contentRect": {
+        "x": 0,
+        "y": 0,
+        "width": 1268,
+        "height": 902
+      },
+      "scale": 1
+    }
+  },
+  "camera-uuids": [
+    "f43b2df4-1eff-4d0f-adc1-4d33963cc2e0",
+    "6461f687-af22-49d6-9f79-b401f313e3e4",
+    "410fb52a-1c7b-47b1-acde-a94377ce0882",
+    "51974a26-1c54-4d57-bc46-3298ca53460d",
+    "4c983ef6-775f-47f4-b01c-765453d7ee8a",
+    "d8968a2c-f82b-4329-a1df-5df4f70d4eaf",
+    "4a4ff202-55c4-4baf-aa0f-6c2082a9bbce"
+  ],
+  "camera": {
+    "color": [
+      48,
+      48,
+      48,
+      255
+    ],
+    "fov": 45,
+    "far": 10000,
+    "near": 0.01,
+    "wheelSpeed": 0.01,
+    "wanderSpeed": 10,
+    "enableAcceleration": true,
+    "size": "__default_design__",
+    "far2D": 10000,
+    "near2D": 1,
+    "wheelSpeed2D": 6,
+    "iso": 0,
+    "aperture": 19,
+    "shutter": 7
+  }
+}

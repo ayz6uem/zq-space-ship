@@ -1,0 +1,12 @@
+library/
+temp/
+build/
+local/
+settings/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
